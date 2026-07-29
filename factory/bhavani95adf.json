@@ -1,0 +1,15 @@
+{
+	"name": "bhavani95adf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "aa27e06f-b7b5-44b9-8dab-7c0513e2984a",
+		"tenantId": "2f453d38-0bdd-4b40-9d05-39f8e8631311"
+	}
+}
